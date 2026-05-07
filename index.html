@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 9th Monthsary My Love - Everlasting Love Spell</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Audio -->
+    <!-- Place a licensed mp3 at assets/audio/frieren-ost.mp3 -->
+    <audio id="bgMusic" autoplay loop preload="none">
+        <source src="OST Sousou no Frieren - Time Flows Ever Onward - Years after the death of Himmel - 1 hour [YyQWhZATyxU].mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Scene 1: Landing Page with Flamme Flowers -->
+    <section id="scene1" class="scene active">
+        <div class="starfield"></div>
+        <div class="music-controls">
+            <button class="music-toggle" id="musicToggle" type="button">Music: Off</button>
+            <a class="music-link" href="https://open.spotify.com/album/20oJ5XCGpm3mZsUqDi3zM4" target="_blank" rel="noopener">Official OST</a>
+        </div>
+        
+        <div class="flowers-container">
+            <div class="flower flower-1"></div>
+            <div class="flower flower-2"></div>
+            <div class="flower flower-3"></div>
+            <div class="flower flower-4"></div>
+            <div class="flower flower-5"></div>
+        </div>
+        <div class="moonweed-mana" aria-hidden="true">
+            <span class="mana-petal"></span>
+            <span class="mana-petal"></span>
+            <span class="mana-petal"></span>
+            <span class="mana-petal"></span>
+            <span class="mana-petal"></span>
+            <span class="mana-petal"></span>
+            <span class="mana-petal"></span>
+            <span class="mana-petal"></span>
+        </div>
+        
+        <div class="landing-content">
+            <h1 class="title-glow">HAPPY 9TH MONTHSARY MY LOVE</h1>
+            <p class="subtitle">Our Journey Together</p>
+            
+            <div class="grimoire-container" id="grimoire1" role="button" tabindex="0" aria-label="Open Everlasting Love Spell grimoire">
+                <div class="grimoire">
+                    <div class="grimoire-spine"></div>
+                    <div class="grimoire-cover">
+                        <div class="grimoire-title">Everlasting<br>Love Spell</div>
+                        <div class="grimoire-symbol">✦</div>
+                    </div>
+                </div>
+                <p class="click-hint">Click the grimoire to read my feelings...</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Scene 2: Letter Grimoire -->
+    <section id="scene2" class="scene">
+        <div class="starfield"></div>
+        
+        <div class="letter-container">
+            <button class="close-btn" id="closeLetterBtn" aria-label="Close letter grimoire">✕</button>
+            
+            <div class="grimoire-page">
+                <div class="page-decoration top">✦ ✦ ✦</div>
+                
+                <h2 class="letter-title">To My Dearest Chylle</h2>
+                
+                <div class="letter-content">
+                    <p>My most cherished one,</p>
+                    
+                    <p>Nine months have passed since you became the light in my life, and every single day feels like a blessing I never knew I needed. From the moments I wake up until the night falls, you are constantly in my thoughts—in every breath, every heartbeat, every spark of joy I feel.</p>
+                    
+                    <p>You know that before anything else in my day, before I even rise from my bed, my first action is to message you. It's not just a habit, my love—it's a necessity. You are the first thought that graces my mind when consciousness returns to me. The moment my eyes open to this world, they open seeking you. Your name, your smile, your presence—these are the threads that weave through every moment of my existence.</p>
+                    
+                    <p>Even on the days that seem mundane and ordinary, when the world feels heavy and gray, you light it up. On those boring days that would otherwise fade into the darkness of forgetting, I find myself smiling at the thought of you. You transform the ordinary into extraordinary. A simple conversation with you becomes the highlight of my day. A single message from you sends my heart soaring.</p>
+                    
+                    <p>Throughout the heavens and earth, across all the dimensions and planes of existence, you are the chosen one whom I love. Not because of fate or circumstance, but because with every fiber of my being, my soul recognizes you as my eternal counterpart. I love you in this lifetime and I know, with absolute certainty, that I would choose you in every lifetime to come.</p>
+                    
+                    <p>Thank you for being mine. Thank you for accepting this heart of mine, which beats only for you. On this 9-month milestone, I want you to know that I am more grateful, more in love, and more committed than ever before.</p>
+                    
+                    <p class="signature">Forever yours,<br><span class="signature-name">Your Beloved</span></p>
+                </div>
+                
+                <div class="page-decoration bottom">✦ ✦ ✦</div>
+                
+                <div class="page-turn-hint" id="readHint">Read until the end to unlock the next grimoire...</div>
+                <button class="next-btn locked" id="nextBtn" disabled>Unlock Our Memory Grimoire →</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Scene 3: Memory Grimoire -->
+    <section id="scene3" class="scene">
+        <div class="starfield"></div>
+
+        <div class="landing-content memory-grimoire-section">
+            <h2 class="subtitle">A New Spell Has Appeared</h2>
+
+            <div class="grimoire-container" id="grimoire2" role="button" tabindex="0" aria-label="Open Grimoire of Our Memories">
+                <div class="grimoire">
+                    <div class="grimoire-spine"></div>
+                    <div class="grimoire-cover">
+                        <div class="grimoire-title">Grimoire of<br>Our Memories</div>
+                        <div class="grimoire-symbol">✦</div>
+                    </div>
+                </div>
+                <p class="click-hint">Click to reveal our moments together...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 4: Photo Gallery Grimoire -->
+    <section id="scene4" class="scene">
+        <div class="starfield"></div>
+
+        <button class="close-btn" id="closeGalleryBtn" aria-label="Close memories gallery">✕</button>
+
+        <div class="gallery-container memory-book">
+            <h2 class="gallery-title">Our Moments Together</h2>
+            
+            <div class="photo-gallery">
+                <div class="photo-frame">
+                    <img src="42d60f51-80cf-47bc-9892-a0045efbdea5.jfif" alt="Our Memory 1" loading="lazy" decoding="async">
+                    <div class="frame-glow"></div>
+                </div>
+                <div class="photo-frame">
+                    <img src="55d2f637-b3b7-40db-a80d-5f171ac9cf07.jfif" alt="Our Memory 2" loading="lazy" decoding="async">
+                    <div class="frame-glow"></div>
+                </div>
+                <div class="photo-frame">
+                    <img src="ea33ea12-b685-4415-ab6f-ded915e20679.jfif" alt="Our Memory 3" loading="lazy" decoding="async">
+                    <div class="frame-glow"></div>
+                </div>
+                <div class="photo-frame">
+                    <img src="ee275e36-2f53-4e8c-944f-f4c1bfc0dc0f.jfif" alt="Our Memory 4" loading="lazy" decoding="async">
+                    <div class="frame-glow"></div>
+                </div>
+                <div class="photo-frame">
+                    <img src="fe2b8241-4f64-498f-850d-589b1bcdf1fc.jfif" alt="Our Memory 5" loading="lazy" decoding="async">
+                    <div class="frame-glow"></div>
+                </div>
+                <div class="photo-frame">
+                    <img src="9f231672-b640-40bb-bd7c-767b154a4091.jfif" alt="Our Memory 6" loading="lazy" decoding="async">
+                    <div class="frame-glow"></div>
+                </div>
+                <div class="photo-frame">
+                    <img src="a1c2620f-3f40-40a4-9841-172fb3da51f7.jfif" alt="Our Memory 7" loading="lazy" decoding="async">
+                    <div class="frame-glow"></div>
+                </div>
+                <div class="photo-frame">
+                    <img src="ba029491-8962-4ac1-8deb-1b1d482a9561.jfif" alt="Our Memory 8" loading="lazy" decoding="async">
+                    <div class="frame-glow"></div>
+                </div>
+            </div>
+            
+            <div class="gallery-message">
+                <p>These are treasures I hold dear—moments captured with you by my side.</p>
+                <p class="final-message">Happy 9 Monthsary, Chylle. I love you.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
